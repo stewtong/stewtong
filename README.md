@@ -4,8 +4,8 @@ I deploy and benchmark open-weight models, run post-training experiments and bui
 
 ## Technical focus
 
-- **Inference** · Model serving, [speculative decoding](https://github.com/stewtong/b200-dsv41-flash), long-context performance, GPU utilization and deployment economics.
-- **Post-training** · [Reinforcement learning](https://github.com/stewtong/agentic-rl-bird), fine-tuning, evaluation and inference-time scaling.
+- **Inference** · Model serving with [vLLM](https://github.com/stewtong/b200-dsv41-flash) and [SGLang](https://github.com/stewtong/b200-glm53), speculative decoding, long-context performance and deployment economics.
+- **Post-training** · Reinforcement learning with [GRPO](https://github.com/stewtong/agentic-rl-bird), LoRA fine-tuning, evaluation and inference-time scaling.
 - **Physical AI** · World models, synthetic data generation, [robotics](https://github.com/nebius/nebius-physical-ai/pull/1101) and simulation.
 - **Coding agents** · [Multi-agent orchestration](https://github.com/stewtong/tf-fanout), persistent memory, model routing and token economics.
 - **Open-weight ecosystem** · Model customization, adoption patterns and inference infrastructure.
